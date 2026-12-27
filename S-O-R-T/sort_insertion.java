@@ -6,7 +6,9 @@ public class sort_insertion {
 
     static void inser_sort(int[] arr){
         for(int i=0;i<arr.length;i++){
-            for(int j=)
+            for(int j=0;j<i+1;j++){
+                
+            }
         }
     }
 }
